@@ -54,3 +54,4 @@ let package = Package(
 * [[ Signal ]]
 * [[ Buffer ]]
 * [[ Time ]]
+* [[ Utility ]]
