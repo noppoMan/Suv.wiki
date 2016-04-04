@@ -5,7 +5,7 @@
 ### Ubuntu
 ```sh
 # Install build tools and libssl-dev
-apt-get install build-essential libtool libssl-dev
+apt-get install build-essential libtool libssl-dev automake
 
 # build and install libuv
 git clone https://github.com/libuv/libuv.git
